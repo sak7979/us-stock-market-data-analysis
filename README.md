@@ -64,3 +64,9 @@ Datascience/
 **Note:** The original dataset is not included in this GitHub repository. Download it separately from Kaggle before running the notebooks.
 
 Please refer to the Kaggle dataset page for its licence and usage conditions.
+
+## Project Status
+
+This project is under development. The notebooks are organized
+to cover data understanding, cleaning, exploratory analysis,
+financial metrics, company comparisons and machine learning.
