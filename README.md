@@ -1,0 +1,33 @@
+# US Stock Market Data Analysis
+
+A beginner-friendly Pandas, NumPy, Matplotlib, Seaborn and scikit-learn project using the supplied historical stock dataset. The original `Stocks/` directory is preserved and is never edited.
+
+## Setup
+
+From this directory:
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m pip install ipykernel
+python -m ipykernel install --user --name stock-analysis
+jupyter notebook notebooks
+```
+
+If `py` is unavailable, use your installed Python 3.13 executable with `-m venv .venv`. Run notebooks from the project root so relative paths work. The dataset uses the original spelling `technials`; do not rename it.
+
+## Study order
+
+1. `01_data_understanding`: inspect files, columns, dates, types and data quality.
+2. `02_data_cleaning`: make explicit, reproducible cleaning decisions.
+3. `03_exploratory_data_analysis`: explore prices, volume, returns, distributions and unusual movements.
+4. `04_financial_analysis`: calculate returns, moving averages, volatility and drawdown.
+5. `05_company_comparison`: compare AAPL, MSFT, NVDA, GOOGL, AMZN and META where files exist.
+6. `06_machine_learning`: predict next-day direction with chronological splits and simple models.
+
+Charts are saved to `outputs/charts/`. Technical columns are inspected before use; the supplied technical files include RSI, MACD, Bollinger-related columns, moving-average signals and volume indicators. Financial predictions are educational and are not investment advice.
+
+## Limitations
+
+Historical prices do not guarantee future results. The dataset ends in 2022-06-29 for the inspected price files. Technical train/test ranges and available tickers can differ. The ML notebook uses a small feature set and chronological validation, but market regime changes, transaction costs and other real-world effects are not modeled.
