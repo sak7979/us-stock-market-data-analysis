@@ -31,3 +31,36 @@ Charts are saved to `outputs/charts/`. Technical columns are inspected before us
 ## Limitations
 
 Historical prices do not guarantee future results. The dataset ends in 2022-06-29 for the inspected price files. Technical train/test ranges and available tickers can differ. The ML notebook uses a small feature set and chronological validation, but market regime changes, transaction costs and other real-world effects are not modeled.
+
+## Dataset Source
+
+This project uses the **US Stock Market Data** dataset published by Mohammed Obeidat on Kaggle.
+
+- **Dataset:** US Stock Market Data
+- **Publisher:** Mohammed Obeidat
+- **Source:** [Kaggle – US Stock Market Data](https://www.kaggle.com/datasets/mohammedobeidat/us-stock-market-data)
+
+### Download Instructions
+
+1. Visit the Kaggle dataset page linked above.
+2. Download the dataset ZIP file.
+3. Extract the contents into the project root directory.
+4. Ensure the extracted folder is named `Stocks`.
+
+Expected local structure:
+
+```text
+Datascience/
+├── Stocks/
+│   ├── fundamentals/
+│   ├── raw/
+│   ├── technials/
+│   └── market_indicators.csv
+├── notebooks/
+├── src/
+└── README.md
+```
+
+**Note:** The original dataset is not included in this GitHub repository. Download it separately from Kaggle before running the notebooks.
+
+Please refer to the Kaggle dataset page for its licence and usage conditions.
